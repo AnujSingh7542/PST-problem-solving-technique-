@@ -1,5 +1,5 @@
 # write a program to form a fibonnaci Triangle
-n =int(input("Enter a numberof rows"))
+n =int(input("Enter a number of rows"))
 a = 0
 b = 1
 for i in range(1,n+1):
