@@ -2,8 +2,7 @@
 
 # for ex:- n = 12 
 # divisor = 1,2,3,4,6
-# sum = 1+2+3+4+6
-#     = 16 
+# sum = 1+2+3+4+6= 16 
 #  n < sum then it is a Abundant Number.
 
 num =int(input("Enter a number"))
